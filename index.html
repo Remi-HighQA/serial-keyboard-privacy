@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Serial to Keyboard — Privacy Policy</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #222;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .logo { display:flex; align-items:center; gap:14px; margin-bottom:32px; }
+    .logo img { width:52px; height:52px; border-radius:8px; }
+    .logo-text h1 { margin:0; font-size:20px; color:#111; }
+    .logo-text p  { margin:0; font-size:13px; color:#666; }
+    h2 { font-size:17px; color:#111; margin-top:32px; border-bottom:1px solid #eee; padding-bottom:6px; }
+    p  { margin:10px 0; }
+    ul { margin:8px 0 8px 20px; }
+    li { margin:4px 0; }
+    .updated { font-size:13px; color:#888; margin-bottom:24px; }
+    footer { margin-top:48px; padding-top:16px; border-top:1px solid #eee; font-size:13px; color:#888; }
+    a { color:#2563eb; }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <div class="logo-text">
+      <h1>Serial → Keyboard</h1>
+      <p>by High QA &nbsp;·&nbsp; Chrome Extension Privacy Policy</p>
+    </div>
+  </div>
+
+  <p class="updated">Last updated: May 2026</p>
+
+  <p>High QA ("we", "our") operates the <strong>Serial to Keyboard</strong> Chrome extension. This page explains what data the extension handles and how it is used.</p>
+
+  <h2>1. Overview</h2>
+  <p>Serial to Keyboard is a utility extension that reads measurement data from a serial port device (such as a digital caliper or gauge) and types it as keyboard input into the active window or web application. All processing occurs entirely on the user's local machine. No data is transmitted to external servers.</p>
+
+  <h2>2. Data Handled</h2>
+  <ul>
+    <li><strong>Serial port data</strong> — measurement values received from a connected hardware device (e.g. caliper readings). This data is read locally and typed into the active window. It is never stored beyond the current session.</li>
+    <li><strong>User settings</strong> — configuration preferences such as baud rate, separator character, device ID format, and target window name. These are stored locally in Chrome's extension storage and never transmitted externally.</li>
+    <li><strong>Active tab information</strong> — the extension tracks which browser tab was last active in order to inject measurement data into the correct input field. Tab URLs and content are not read, stored, or transmitted.</li>
+  </ul>
+
+  <h2>3. Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do not collect personally identifiable information</li>
+    <li>We do not collect browsing history</li>
+    <li>We do not transmit any data to High QA servers or third parties</li>
+    <li>We do not use analytics or tracking of any kind</li>
+    <li>We do not sell data to any party</li>
+  </ul>
+
+  <h2>4. Permissions Used</h2>
+  <ul>
+    <li><strong>activeTab / tabs</strong> — to identify the target tab for keyboard injection</li>
+    <li><strong>scripting</strong> — to deliver measurement data as keyboard input to the active web page</li>
+    <li><strong>storage</strong> — to save user configuration settings locally</li>
+    <li><strong>nativeMessaging</strong> — to communicate with the companion native host application which performs OS-level keyboard simulation</li>
+    <li><strong>host permissions</strong> — to inject input into web applications on any domain</li>
+  </ul>
+
+  <h2>5. Native Host Application</h2>
+  <p>The extension communicates with a companion Windows application (<code>host.exe</code>) installed separately on the user's machine. This application receives text from the extension and types it into the active OS window using the Windows <code>SendInput</code> API. All communication between the extension and the native host is local to the user's machine.</p>
+
+  <h2>6. Data Retention</h2>
+  <p>Measurement data is processed in real time and is not stored. User settings are stored locally in Chrome's extension storage and can be cleared at any time by removing the extension.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>We may update this privacy policy from time to time. Changes will be reflected on this page with an updated date.</p>
+
+  <h2>8. Contact</h2>
+  <p>For questions about this privacy policy, contact us at:<br/>
+  <a href="https://www.highqa.com">www.highqa.com</a><br/>
+  High QA, Inc.</p>
+
+  <footer>
+    &copy; 2026 High QA, Inc. All rights reserved.
+  </footer>
+
+</body>
+</html>
